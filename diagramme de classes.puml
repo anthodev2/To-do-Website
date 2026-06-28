@@ -1,0 +1,11 @@
+@startuml Diagramme de classes
+
+entity "Task" as task {
+  * id : int 
+  * idUser: int
+  * text : string
+  * done : boolean
+  * order :  int
+}
+
+@enduml

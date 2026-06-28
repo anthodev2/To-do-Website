@@ -1,0 +1,24 @@
+@startuml diagramme de cas d'utilisation
+left to right direction
+
+actor Visiteur
+actor Utilisateur
+
+package "Todo" {
+    Utilisateur --|> Visiteur
+
+    (Visiteur) --> (Créer un compte) 
+    (Visiteur) --> (Se connecter) 
+
+    (Utilisateur) --> (Voir la liste des tâches)
+
+    (Voir la liste des tâches) --> (Ajouter une tâche)
+    (Voir la liste des tâches) --> (Supprimer une tâche)
+    (Voir la liste des tâches) --> (Valider une tâche)
+    (Voir la liste des tâches) --> (Réordonner les tâches)
+    (Voir la liste des tâches) --> (Supprimer toutes les tâches)
+
+    (Utilisateur) --> (Se déconnecter)
+}
+
+@enduml
