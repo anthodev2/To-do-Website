@@ -28,19 +28,7 @@ maildev
 
 ### Diagramme de classes
 
-```plantuml
-@startuml Diagramme de classes
-
-entity "Task" as task {
-  * id : int 
-  * idUser: int
-  * text : string
-  * done : boolean
-  * order :  int
-}
-
-@enduml
-```
+![Diagramme de classes](diagramme%20de%20classes.png)
 
 ### Générer la base de données
 
@@ -63,32 +51,8 @@ php spark db:seed TodoSeeder
 
 
 ## Diagramme de cas d'utilisation
-```plantuml
-@startuml diagramme de cas d'utilisation
-left to right direction
 
-actor Visiteur
-actor Utilisateur
-
-package "Todo" {
-    Utilisateur --|> Visiteur
-
-    (Visiteur) --> (Créer un compte) 
-    (Visiteur) --> (Se connecter) 
-
-    (Utilisateur) --> (Voir la liste des tâches)
-
-    (Voir la liste des tâches) --> (Ajouter une tâche)
-    (Voir la liste des tâches) --> (Supprimer une tâche)
-    (Voir la liste des tâches) --> (Valider une tâche)
-    (Voir la liste des tâches) --> (Réordonner les tâches)
-    (Voir la liste des tâches) --> (Supprimer toutes les tâches)
-
-    (Utilisateur) --> (Se déconnecter)
-}
-
-@enduml
-```
+![Diagramme de cas d'utilisation](diagramme%20de%20cas%20d'utilisation.png)
 
 ### Comptes utilisateur test par défaut
 
